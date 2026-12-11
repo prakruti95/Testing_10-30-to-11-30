@@ -1,0 +1,278 @@
+{
+  "info": {
+    "_postman_id": "dc756ff5-21b9-455b-8f29-76c64cbc6ddf",
+    "name": "Riddhi_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54898464",
+    "_collection_link": "https://go.postman.co/collection/54898464-dc756ff5-21b9-455b-8f29-76c64cbc6ddf?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "11-12",
+      "item": [
+        {
+          "name": "Signup",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "riddhi",
+                  "type": "text"
+                },
+                {
+                  "key": "surname",
+                  "value": "xyz",
+                  "type": "text"
+                },
+                {
+                  "key": "email",
+                  "value": "r@gmail.com",
+                  "type": "text"
+                },
+                {
+                  "key": "gender",
+                  "value": "female",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "123456",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://shivaay.us.cc/task/signup.php",
+              "protocol": "https",
+              "host": [
+                "shivaay",
+                "us",
+                "cc"
+              ],
+              "path": [
+                "task",
+                "signup.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Signin",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "email",
+                  "value": "r@gmail.com",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "123456",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://shivaay.us.cc/task/signin.php",
+              "protocol": "https",
+              "host": [
+                "shivaay",
+                "us",
+                "cc"
+              ],
+              "path": [
+                "task",
+                "signin.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Insert",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "pname",
+                  "value": "samsung A10",
+                  "type": "text"
+                },
+                {
+                  "key": "pprice",
+                  "value": "15000",
+                  "type": "text"
+                },
+                {
+                  "key": "pdes",
+                  "value": "good phone",
+                  "type": "text"
+                },
+                {
+                  "key": "pimage",
+                  "type": "file",
+                  "src": [
+                    "/D:/photos/abcd.png"
+                  ]
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://shivaay.us.cc/task/insert.php",
+              "protocol": "https",
+              "host": [
+                "shivaay",
+                "us",
+                "cc"
+              ],
+              "path": [
+                "task",
+                "insert.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "View",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://shivaay.us.cc/task/view.php",
+              "protocol": "https",
+              "host": [
+                "shivaay",
+                "us",
+                "cc"
+              ],
+              "path": [
+                "task",
+                "view.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "update",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "pname",
+                  "value": "samsung",
+                  "type": "text"
+                },
+                {
+                  "key": "pprice",
+                  "value": "12000",
+                  "type": "text"
+                },
+                {
+                  "key": "pdes",
+                  "value": "good phone",
+                  "type": "text"
+                },
+                {
+                  "key": "pimage",
+                  "type": "file",
+                  "src": [
+                    "/D:/photos/abcd.png"
+                  ]
+                },
+                {
+                  "key": "id",
+                  "value": "2",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://shivaay.us.cc/task/update.php?pname=vivo v10&pprice=12000&pdes=good phone&pimage&id",
+              "protocol": "https",
+              "host": [
+                "shivaay",
+                "us",
+                "cc"
+              ],
+              "path": [
+                "task",
+                "update.php"
+              ],
+              "query": [
+                {
+                  "key": "pname",
+                  "value": "vivo v10"
+                },
+                {
+                  "key": "pprice",
+                  "value": "12000"
+                },
+                {
+                  "key": "pdes",
+                  "value": "good phone"
+                },
+                {
+                  "key": "pimage",
+                  "value": ""
+                },
+                {
+                  "key": "id",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "id",
+                  "value": "2",
+                  "type": "text"
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://shivaay.us.cc/task/delete.php",
+              "protocol": "https",
+              "host": [
+                "shivaay",
+                "us",
+                "cc"
+              ],
+              "path": [
+                "task",
+                "delete.php"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

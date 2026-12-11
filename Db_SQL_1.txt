@@ -11,7 +11,6 @@ SQL - structured query language
 
 3)DQL - data query language
 -> select
-
 4)DCL - data control language
 -> rollback,commit
 
