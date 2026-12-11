@@ -1,0 +1,6 @@
+SELECT * FROM students LEFT JOIN location on students.id = location.id
+UNION
+SELECT * FROM students RIGHT JOIN location on students.id = location.id
+
+
+foreign key -> index
